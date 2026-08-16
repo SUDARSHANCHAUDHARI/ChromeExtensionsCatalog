@@ -23,10 +23,10 @@ GitHub reports JavaScript for `Reloadr`, `Napr`, and `Purgr`. The other 26 repos
 
 ## Implementation coverage
 
-- `Reloadr`, `Napr`, and `Purgr` contain extension implementation files in addition to their documentation and license.
-- The other 26 repositories currently contain a root README and LICENSE only.
+- `Reloadr`, `Napr`, `Purgr`, and `Declinr` contain extension implementation files in addition to their documentation and license.
+- The other 25 repositories currently contain a root README and LICENSE only.
 
-Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`) and Purgr (`2c1230e`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; neither has yet been loaded into Chrome for runtime testing.
+Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), and Declinr (`e13f447`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr immediately after its push, so the language table remains unchanged pending remote classification.
 
 ## Local worktree state
 
