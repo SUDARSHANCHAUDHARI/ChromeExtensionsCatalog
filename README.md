@@ -11,7 +11,7 @@ Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **
 | [Countr](https://github.com/SUDARSHANCHAUDHARI/Countr) | Word and character counter for selected text. | Unknown | Private |
 | [Deadlinkr](https://github.com/SUDARSHANCHAUDHARI/Deadlinkr) | Broken-link checker for the current page. | Unknown | Private |
 | [Declinr](https://github.com/SUDARSHANCHAUDHARI/Declinr) | Automatically decline non-essential cookie and consent banners. | Unknown | Private |
-| [Dedupr](https://github.com/SUDARSHANCHAUDHARI/Dedupr) | Find and close duplicate tabs across windows. | Unknown | Private |
+| [Dedupr](https://github.com/SUDARSHANCHAUDHARI/Dedupr) | Find and close duplicate tabs across windows. | JavaScript | Private |
 | [Dialr](https://github.com/SUDARSHANCHAUDHARI/Dialr) | Speed-dial new-tab page. | Unknown | Private |
 | [Driftr](https://github.com/SUDARSHANCHAUDHARI/Driftr) | Hands-free scrolling at an adjustable speed. | Unknown | Private |
 | [Duskr](https://github.com/SUDARSHANCHAUDHARI/Duskr) | Dark mode for any site. | Unknown | Private |

@@ -16,17 +16,17 @@ Audit date: 2026-08-16
 
 | Language | Repositories |
 |---|---:|
-| JavaScript | 3 |
-| Unknown | 26 |
+| JavaScript | 4 |
+| Unknown | 25 |
 
-GitHub reports JavaScript for `Reloadr`, `Napr`, and `Purgr`. The other 26 repositories do not currently report a primary language.
+GitHub reports JavaScript for `Reloadr`, `Napr`, `Purgr`, and `Dedupr`. The other 25 repositories do not currently report a primary language.
 
 ## Implementation coverage
 
-- `Reloadr`, `Napr`, `Purgr`, `Declinr`, `Scratchr`, and `Parkr` contain extension implementation files in addition to their documentation and license.
-- The other 23 repositories currently contain a root README and LICENSE only.
+- `Reloadr`, `Napr`, `Purgr`, `Declinr`, `Scratchr`, `Parkr`, and `Dedupr` contain extension implementation files in addition to their documentation and license.
+- The other 22 repositories currently contain a root README and LICENSE only.
 
-Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), Declinr (`e13f447`), Scratchr (`a6cfcba`), and Parkr (`375fbc2`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr, Scratchr, or Parkr immediately after their pushes, so the language table remains unchanged pending remote classification.
+Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), Declinr (`e13f447`), Scratchr (`a6cfcba`), Parkr (`375fbc2`), and Dedupr (`0a9b5d7`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr, Scratchr, or Parkr immediately after their pushes.
 
 ## Local worktree state
 
