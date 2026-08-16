@@ -16,17 +16,17 @@ Audit date: 2026-08-16
 
 | Language | Repositories |
 |---|---:|
-| JavaScript | 5 |
-| Unknown | 24 |
+| JavaScript | 6 |
+| Unknown | 23 |
 
-GitHub reports JavaScript for `Reloadr`, `Napr`, `Purgr`, `Dedupr`, and `Jumpr`. The other 24 repositories do not currently report a primary language.
+GitHub reports JavaScript for `Reloadr`, `Napr`, `Purgr`, `Dedupr`, `Jumpr`, and `Driftr`. The other 23 repositories do not currently report a primary language.
 
 ## Implementation coverage
 
-- `Reloadr`, `Napr`, `Purgr`, `Declinr`, `Scratchr`, `Parkr`, `Dedupr`, `Jumpr`, `Calmr`, and `Zonr` contain extension implementation files in addition to their documentation and license.
-- The other 19 repositories currently contain a root README and LICENSE only.
+- `Reloadr`, `Napr`, `Purgr`, `Declinr`, `Scratchr`, `Parkr`, `Dedupr`, `Jumpr`, `Calmr`, `Zonr`, and `Driftr` contain extension implementation files in addition to their documentation and license.
+- The other 18 repositories currently contain a root README and LICENSE only.
 
-Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), Declinr (`e13f447`), Scratchr (`a6cfcba`), Parkr (`375fbc2`), Dedupr (`0a9b5d7`), Jumpr (`698eb41`), Calmr (`68e5993`), and Zonr (`13e7248`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr, Scratchr, Parkr, Calmr, or Zonr immediately after their pushes.
+Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), Declinr (`e13f447`), Scratchr (`a6cfcba`), Parkr (`375fbc2`), Dedupr (`0a9b5d7`), Jumpr (`698eb41`), Calmr (`68e5993`), Zonr (`13e7248`), and Driftr (`829e9e5`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr, Scratchr, Parkr, Calmr, or Zonr immediately after their pushes.
 
 ## Local worktree state
 

@@ -13,7 +13,7 @@ Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **
 | [Declinr](https://github.com/SUDARSHANCHAUDHARI/Declinr) | Automatically decline non-essential cookie and consent banners. | Unknown | Private |
 | [Dedupr](https://github.com/SUDARSHANCHAUDHARI/Dedupr) | Find and close duplicate tabs across windows. | JavaScript | Private |
 | [Dialr](https://github.com/SUDARSHANCHAUDHARI/Dialr) | Speed-dial new-tab page. | Unknown | Private |
-| [Driftr](https://github.com/SUDARSHANCHAUDHARI/Driftr) | Hands-free scrolling at an adjustable speed. | Unknown | Private |
+| [Driftr](https://github.com/SUDARSHANCHAUDHARI/Driftr) | Hands-free scrolling at an adjustable speed. | JavaScript | Private |
 | [Duskr](https://github.com/SUDARSHANCHAUDHARI/Duskr) | Dark mode for any site. | Unknown | Private |
 | [Formr](https://github.com/SUDARSHANCHAUDHARI/Formr) | Automatic form filler for test data. | Unknown | Private |
 | [Freshr](https://github.com/SUDARSHANCHAUDHARI/Freshr) | Clear cache and cookies for the current site. | Unknown | Private |
