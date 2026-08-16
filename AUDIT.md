@@ -16,17 +16,17 @@ Audit date: 2026-08-16
 
 | Language | Repositories |
 |---|---:|
-| JavaScript | 2 |
-| Unknown | 27 |
+| JavaScript | 3 |
+| Unknown | 26 |
 
-GitHub reports JavaScript for `Reloadr` and `Napr`. The other 27 repositories do not currently report a primary language.
+GitHub reports JavaScript for `Reloadr`, `Napr`, and `Purgr`. The other 26 repositories do not currently report a primary language.
 
 ## Implementation coverage
 
-- `Reloadr` and `Napr` contain extension implementation files in addition to their documentation and license.
-- The other 27 repositories currently contain a root README and LICENSE only.
+- `Reloadr`, `Napr`, and `Purgr` contain extension implementation files in addition to their documentation and license.
+- The other 26 repositories currently contain a root README and LICENSE only.
 
-Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks at commit `6aa09b0`; it has not yet been loaded into Chrome for runtime testing.
+Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`) and Purgr (`2c1230e`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; neither has yet been loaded into Chrome for runtime testing.
 
 ## Local worktree state
 

@@ -25,7 +25,7 @@ Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **
 | [Parkr](https://github.com/SUDARSHANCHAUDHARI/Parkr) | Save and restore named tab and window sessions. | Unknown | Private |
 | [Pastr](https://github.com/SUDARSHANCHAUDHARI/Pastr) | Clipboard history for copied text and links. | Unknown | Private |
 | [Prettyr](https://github.com/SUDARSHANCHAUDHARI/Prettyr) | Format, inspect, and collapse JSON. | Unknown | Private |
-| [Purgr](https://github.com/SUDARSHANCHAUDHARI/Purgr) | Remove tracking parameters from copied and shared URLs. | Unknown | Private |
+| [Purgr](https://github.com/SUDARSHANCHAUDHARI/Purgr) | Remove tracking parameters from copied and shared URLs. | JavaScript | Private |
 | [Qsend](https://github.com/SUDARSHANCHAUDHARI/Qsend) | Convert the current page URL to a QR code. | Unknown | Private |
 | [Reloadr](https://github.com/SUDARSHANCHAUDHARI/Reloadr) | Bulk and automatic tab reloading for Chrome. | JavaScript | Private |
 | [Rulr](https://github.com/SUDARSHANCHAUDHARI/Rulr) | Measure page elements and inspect font and spacing values. | Unknown | Private |
