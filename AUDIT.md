@@ -23,10 +23,10 @@ GitHub reports JavaScript for `Reloadr`, `Napr`, `Purgr`, `Dedupr`, `Jumpr`, and
 
 ## Implementation coverage
 
-- `Reloadr`, `Napr`, `Purgr`, `Declinr`, `Scratchr`, `Parkr`, `Dedupr`, `Jumpr`, `Calmr`, `Zonr`, and `Driftr` contain extension implementation files in addition to their documentation and license.
-- The other 18 repositories currently contain a root README and LICENSE only.
+- `Reloadr`, `Napr`, `Purgr`, `Declinr`, `Scratchr`, `Parkr`, `Dedupr`, `Jumpr`, `Calmr`, `Zonr`, `Driftr`, and `Annotr` contain extension implementation files in addition to their documentation and license.
+- The other 17 repositories currently contain a root README and LICENSE only.
 
-Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), Declinr (`e13f447`), Scratchr (`a6cfcba`), Parkr (`375fbc2`), Dedupr (`0a9b5d7`), Jumpr (`698eb41`), Calmr (`68e5993`), Zonr (`13e7248`), and Driftr (`829e9e5`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr, Scratchr, Parkr, Calmr, or Zonr immediately after their pushes.
+Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr (`6aa09b0`), Purgr (`2c1230e`), Declinr (`e13f447`), Scratchr (`a6cfcba`), Parkr (`375fbc2`), Dedupr (`0a9b5d7`), Jumpr (`698eb41`), Calmr (`68e5993`), Zonr (`13e7248`), Driftr (`829e9e5`), and Annotr (`99782dc`) passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks; none has yet been loaded into Chrome for runtime testing. GitHub's language endpoint still returned no language data for Declinr, Scratchr, Parkr, Calmr, Zonr, or Annotr immediately after their pushes.
 
 ## Local worktree state
 
