@@ -20,7 +20,7 @@ Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **
 | [Headr](https://github.com/SUDARSHANCHAUDHARI/Headr) | View and edit request cookies and headers. | Unknown | Private |
 | [Hexr](https://github.com/SUDARSHANCHAUDHARI/Hexr) | Color picker with palette history. | Unknown | Private |
 | [Jumpr](https://github.com/SUDARSHANCHAUDHARI/Jumpr) | Fuzzy-search open tabs and switch instantly. | Unknown | Private |
-| [Napr](https://github.com/SUDARSHANCHAUDHARI/Napr) | Suspend inactive tabs to reclaim memory. | Unknown | Private |
+| [Napr](https://github.com/SUDARSHANCHAUDHARI/Napr) | Suspend inactive tabs to reclaim memory. | JavaScript | Private |
 | [Openr](https://github.com/SUDARSHANCHAUDHARI/Openr) | Open a pasted list of URLs in tabs. | Unknown | Private |
 | [Parkr](https://github.com/SUDARSHANCHAUDHARI/Parkr) | Save and restore named tab and window sessions. | Unknown | Private |
 | [Pastr](https://github.com/SUDARSHANCHAUDHARI/Pastr) | Clipboard history for copied text and links. | Unknown | Private |

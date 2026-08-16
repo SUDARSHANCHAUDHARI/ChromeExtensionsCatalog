@@ -1,6 +1,6 @@
 # Chrome Extensions Category Audit
 
-Audit date: 2026-08-15
+Audit date: 2026-08-16
 
 ## Summary
 
@@ -16,17 +16,17 @@ Audit date: 2026-08-15
 
 | Language | Repositories |
 |---|---:|
-| JavaScript | 1 |
-| Unknown | 28 |
+| JavaScript | 2 |
+| Unknown | 27 |
 
-GitHub reports JavaScript for `Reloadr`. The other repositories do not currently report a primary language.
+GitHub reports JavaScript for `Reloadr` and `Napr`. The other 27 repositories do not currently report a primary language.
 
 ## Implementation coverage
 
-- `Reloadr` contains extension implementation files in addition to its documentation and license.
-- The other 28 repositories currently contain a root README and LICENSE only.
+- `Reloadr` and `Napr` contain extension implementation files in addition to their documentation and license.
+- The other 27 repositories currently contain a root README and LICENSE only.
 
-Implementation coverage is an inventory observation, not a runtime-readiness claim. No extension was built, loaded into Chrome, or functionally tested as part of this catalog audit.
+Implementation coverage is an inventory observation, not a runtime-readiness claim. Napr passed headless manifest, path, JavaScript syntax, module import, icon, placeholder, and diff checks at commit `6aa09b0`; it has not yet been loaded into Chrome for runtime testing.
 
 ## Local worktree state
 
