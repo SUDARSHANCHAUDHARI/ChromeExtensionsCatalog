@@ -1,6 +1,6 @@
 # SudarshanTechLabs Chrome Extensions Catalog
 
-Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **Chrome extensions** category.
+Private umbrella catalog for the **31** repositories in the SudarshanTechLabs **Chrome extensions** category.
 
 ## Repositories
 
@@ -15,6 +15,7 @@ Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **
 | [Dialr](https://github.com/SUDARSHANCHAUDHARI/Dialr) | Speed-dial new-tab page. | Unknown | Private |
 | [Driftr](https://github.com/SUDARSHANCHAUDHARI/Driftr) | Hands-free scrolling at an adjustable speed. | JavaScript | Private |
 | [Duskr](https://github.com/SUDARSHANCHAUDHARI/Duskr) | Dark mode for any site. | Unknown | Private |
+| [FlockrExtension](https://github.com/SUDARSHANCHAUDHARI/FlockrExtension) | Flockr as a Chrome MV3 extension: Alt+Shift+F runs the cursor swarm on the current page. | JavaScript | Private |
 | [Formr](https://github.com/SUDARSHANCHAUDHARI/Formr) | Automatic form filler for test data. | Unknown | Private |
 | [Freshr](https://github.com/SUDARSHANCHAUDHARI/Freshr) | Clear cache and cookies for the current site. | Unknown | Private |
 | [Headr](https://github.com/SUDARSHANCHAUDHARI/Headr) | View and edit request cookies and headers. | Unknown | Private |
@@ -31,6 +32,7 @@ Private umbrella catalog for the **29** repositories in the SudarshanTechLabs **
 | [Rulr](https://github.com/SUDARSHANCHAUDHARI/Rulr) | Measure page elements and inspect font and spacing values. | Unknown | Private |
 | [Scratchr](https://github.com/SUDARSHANCHAUDHARI/Scratchr) | Scratchpad for regex, Base64, JWT, and timestamps. | Unknown | Private |
 | [Shotr](https://github.com/SUDARSHANCHAUDHARI/Shotr) | Capture and annotate full pages or selected regions. | Unknown | Private |
+| [Sparkr](https://github.com/SUDARSHANCHAUDHARI/Sparkr) | Hand-gesture light effects on your Google Meet camera (Chrome extension) | JavaScript | Private |
 | [SubrRSS](https://github.com/SUDARSHANCHAUDHARI/SubrRSS) | Find RSS feeds exposed by a site. | Unknown | Private |
 | [Textr](https://github.com/SUDARSHANCHAUDHARI/Textr) | Extract text from screenshots with OCR. | Unknown | Private |
 | [Unitr](https://github.com/SUDARSHANCHAUDHARI/Unitr) | Convert currencies and units from selected text. | Unknown | Private |
