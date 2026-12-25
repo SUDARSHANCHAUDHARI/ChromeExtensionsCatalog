@@ -6,37 +6,37 @@ Private umbrella catalog for the **31** repositories in the SudarshanTechLabs **
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
-| [Annotr](https://github.com/SUDARSHANCHAUDHARI/Annotr) | Highlighter and per-URL web notes. | Unknown | Private |
-| [Calmr](https://github.com/SUDARSHANCHAUDHARI/Calmr) | Reader mode with adjustable font, width, and theme. | Unknown | Private |
-| [Countr](https://github.com/SUDARSHANCHAUDHARI/Countr) | Word and character counter for selected text. | Unknown | Private |
-| [Deadlinkr](https://github.com/SUDARSHANCHAUDHARI/Deadlinkr) | Broken-link checker for the current page. | Unknown | Private |
-| [Declinr](https://github.com/SUDARSHANCHAUDHARI/Declinr) | Automatically decline non-essential cookie and consent banners. | Unknown | Private |
+| [Annotr](https://github.com/SUDARSHANCHAUDHARI/Annotr) | Highlighter and per-URL web notes. | HTML | Private |
+| [Calmr](https://github.com/SUDARSHANCHAUDHARI/Calmr) | Reader mode with adjustable font, width, and theme. | JavaScript | Private |
+| [Countr](https://github.com/SUDARSHANCHAUDHARI/Countr) | Word and character counter for selected text. | JavaScript | Private |
+| [Deadlinkr](https://github.com/SUDARSHANCHAUDHARI/Deadlinkr) | Broken-link checker for the current page. | JavaScript | Private |
+| [Declinr](https://github.com/SUDARSHANCHAUDHARI/Declinr) | Automatically decline non-essential cookie and consent banners. | JavaScript | Private |
 | [Dedupr](https://github.com/SUDARSHANCHAUDHARI/Dedupr) | Find and close duplicate tabs across windows. | JavaScript | Private |
-| [Dialr](https://github.com/SUDARSHANCHAUDHARI/Dialr) | Speed-dial new-tab page. | Unknown | Private |
+| [Dialr](https://github.com/SUDARSHANCHAUDHARI/Dialr) | Speed-dial new-tab page. | JavaScript | Private |
 | [Driftr](https://github.com/SUDARSHANCHAUDHARI/Driftr) | Hands-free scrolling at an adjustable speed. | JavaScript | Private |
-| [Duskr](https://github.com/SUDARSHANCHAUDHARI/Duskr) | Dark mode for any site. | Unknown | Private |
+| [Duskr](https://github.com/SUDARSHANCHAUDHARI/Duskr) | Dark mode for any site. | JavaScript | Private |
 | [FlockrExtension](https://github.com/SUDARSHANCHAUDHARI/FlockrExtension) | Flockr as a Chrome MV3 extension: Alt+Shift+F runs the cursor swarm on the current page. | JavaScript | Private |
-| [Formr](https://github.com/SUDARSHANCHAUDHARI/Formr) | Automatic form filler for test data. | Unknown | Private |
-| [Freshr](https://github.com/SUDARSHANCHAUDHARI/Freshr) | Clear cache and cookies for the current site. | Unknown | Private |
-| [Headr](https://github.com/SUDARSHANCHAUDHARI/Headr) | View and edit request cookies and headers. | Unknown | Private |
-| [Hexr](https://github.com/SUDARSHANCHAUDHARI/Hexr) | Color picker with palette history. | Unknown | Private |
+| [Formr](https://github.com/SUDARSHANCHAUDHARI/Formr) | Automatic form filler for test data. | JavaScript | Private |
+| [Freshr](https://github.com/SUDARSHANCHAUDHARI/Freshr) | Clear cache and cookies for the current site. | JavaScript | Private |
+| [Headr](https://github.com/SUDARSHANCHAUDHARI/Headr) | View and edit request cookies and headers. | JavaScript | Private |
+| [Hexr](https://github.com/SUDARSHANCHAUDHARI/Hexr) | Color picker with palette history. | JavaScript | Private |
 | [Jumpr](https://github.com/SUDARSHANCHAUDHARI/Jumpr) | Fuzzy-search open tabs and switch instantly. | JavaScript | Private |
 | [Napr](https://github.com/SUDARSHANCHAUDHARI/Napr) | Suspend inactive tabs to reclaim memory. | JavaScript | Private |
-| [Openr](https://github.com/SUDARSHANCHAUDHARI/Openr) | Open a pasted list of URLs in tabs. | Unknown | Private |
-| [Parkr](https://github.com/SUDARSHANCHAUDHARI/Parkr) | Save and restore named tab and window sessions. | Unknown | Private |
-| [Pastr](https://github.com/SUDARSHANCHAUDHARI/Pastr) | Clipboard history for copied text and links. | Unknown | Private |
-| [Prettyr](https://github.com/SUDARSHANCHAUDHARI/Prettyr) | Format, inspect, and collapse JSON. | Unknown | Private |
+| [Openr](https://github.com/SUDARSHANCHAUDHARI/Openr) | Open a pasted list of URLs in tabs. | JavaScript | Private |
+| [Parkr](https://github.com/SUDARSHANCHAUDHARI/Parkr) | Save and restore named tab and window sessions. | JavaScript | Private |
+| [Pastr](https://github.com/SUDARSHANCHAUDHARI/Pastr) | Clipboard history for copied text and links. | JavaScript | Private |
+| [Prettyr](https://github.com/SUDARSHANCHAUDHARI/Prettyr) | Format, inspect, and collapse JSON. | JavaScript | Private |
 | [Purgr](https://github.com/SUDARSHANCHAUDHARI/Purgr) | Remove tracking parameters from copied and shared URLs. | JavaScript | Private |
-| [Qsend](https://github.com/SUDARSHANCHAUDHARI/Qsend) | Convert the current page URL to a QR code. | Unknown | Private |
+| [Qsend](https://github.com/SUDARSHANCHAUDHARI/Qsend) | Convert the current page URL to a QR code. | JavaScript | Private |
 | [Reloadr](https://github.com/SUDARSHANCHAUDHARI/Reloadr) | Bulk and automatic tab reloading for Chrome. | JavaScript | Private |
-| [Rulr](https://github.com/SUDARSHANCHAUDHARI/Rulr) | Measure page elements and inspect font and spacing values. | Unknown | Private |
-| [Scratchr](https://github.com/SUDARSHANCHAUDHARI/Scratchr) | Scratchpad for regex, Base64, JWT, and timestamps. | Unknown | Private |
-| [Shotr](https://github.com/SUDARSHANCHAUDHARI/Shotr) | Capture and annotate full pages or selected regions. | Unknown | Private |
+| [Rulr](https://github.com/SUDARSHANCHAUDHARI/Rulr) | Measure page elements and inspect font and spacing values. | JavaScript | Private |
+| [Scratchr](https://github.com/SUDARSHANCHAUDHARI/Scratchr) | Scratchpad for regex, Base64, JWT, and timestamps. | JavaScript | Private |
+| [Shotr](https://github.com/SUDARSHANCHAUDHARI/Shotr) | Capture and annotate full pages or selected regions. | HTML | Private |
 | [Sparkr](https://github.com/SUDARSHANCHAUDHARI/Sparkr) | Hand-gesture light effects on your Google Meet camera (Chrome extension) | JavaScript | Private |
-| [SubrRSS](https://github.com/SUDARSHANCHAUDHARI/SubrRSS) | Find RSS feeds exposed by a site. | Unknown | Private |
-| [Textr](https://github.com/SUDARSHANCHAUDHARI/Textr) | Extract text from screenshots with OCR. | Unknown | Private |
-| [Unitr](https://github.com/SUDARSHANCHAUDHARI/Unitr) | Convert currencies and units from selected text. | Unknown | Private |
-| [Zonr](https://github.com/SUDARSHANCHAUDHARI/Zonr) | Focus timer and site blocker. | Unknown | Private |
+| [SubrRSS](https://github.com/SUDARSHANCHAUDHARI/SubrRSS) | Find RSS feeds exposed by a site. | JavaScript | Private |
+| [Textr](https://github.com/SUDARSHANCHAUDHARI/Textr) | Extract text from screenshots with OCR. | JavaScript | Private |
+| [Unitr](https://github.com/SUDARSHANCHAUDHARI/Unitr) | Convert currencies and units from selected text. | JavaScript | Private |
+| [Zonr](https://github.com/SUDARSHANCHAUDHARI/Zonr) | Focus timer and site blocker. | JavaScript | Private |
 
 ## Catalog policy
 
