@@ -1,6 +1,8 @@
 # SudarshanTechLabs Chrome Extensions Catalog
 
-Private umbrella catalog for the **31** repositories in the SudarshanTechLabs **Chrome extensions** category.
+Catalog of the **31** repositories in the SudarshanTechLabs **Chrome extensions** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
