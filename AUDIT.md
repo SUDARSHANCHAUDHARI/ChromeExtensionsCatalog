@@ -2,6 +2,8 @@
 
 Audit date: 2026-12-25
 
+> **Update 2026-12-27:** [BugJam](https://github.com/SUDARSHANCHAUDHARI/BugJam) (private, JavaScript) moved here from the Tools category, which makes 32 repositories. The figures below are as audited and do not include it.
+
 ## Summary
 
 - Repositories: 31
