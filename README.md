@@ -1,6 +1,6 @@
 # SudarshanTechLabs Chrome Extensions Catalog
 
-Catalog of the **31** repositories in the SudarshanTechLabs **Chrome extensions** category.
+Catalog of the **32** repositories in the SudarshanTechLabs **Chrome extensions** category.
 
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -9,6 +9,7 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
 | [Annotr](https://github.com/SUDARSHANCHAUDHARI/Annotr) | Highlighter and per-URL web notes. | HTML | Private |
+| [BugJam](https://github.com/SUDARSHANCHAUDHARI/BugJam) | Save a bug report with screenshot, console, network, and repro steps as a local HTML file. | JavaScript | Private |
 | [Calmr](https://github.com/SUDARSHANCHAUDHARI/Calmr) | Reader mode with adjustable font, width, and theme. | JavaScript | Private |
 | [Countr](https://github.com/SUDARSHANCHAUDHARI/Countr) | Word and character counter for selected text. | JavaScript | Private |
 | [Deadlinkr](https://github.com/SUDARSHANCHAUDHARI/Deadlinkr) | Broken-link checker for the current page. | JavaScript | Private |
